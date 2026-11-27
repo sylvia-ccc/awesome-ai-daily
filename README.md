@@ -11,6 +11,7 @@ A daily, source-linked digest of what's happening in AI: model releases, papers,
 ## Digests
 
 <!-- INDEX:START -->
+- [2026-11-27](digests/2026-11-27.md) (11 items)
 - [2026-11-26](digests/2026-11-26.md) (10 items)
 <!-- INDEX:END -->
 
